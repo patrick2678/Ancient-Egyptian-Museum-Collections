@@ -1,0 +1,36 @@
+team:
+  number: null
+  members: [null, null, null, null, null, null]
+  contact: null  # Set a public contact email locally before online collection
+  twist: null  # Pending instructor confirmation before final submission
+sample:
+  seed: 22026
+  size: 400
+  per_museum: 200
+  # Provisional for development and testing, pending instructor confirmation.
+  start_year: -3000
+  end_year: -300
+paths:
+  raw: data/raw
+  interim: data/interim
+  rejected: data/rejected
+  final: data/final
+  reports: reports
+  figures: reports/figures
+  logs: logs
+api:
+  met_search: https://collectionapi.metmuseum.org/public/collection/v1.1/search
+  met_objects: https://collectionapi.metmuseum.org/public/collection/v1/objects/
+  chicago: https://api.artic.edu/api/v1/artworks
+  wiki: https://en.wikipedia.org/wiki/List_of_pharaohs
+  robots: https://en.wikipedia.org/robots.txt
+  met_limit: 500
+  chicago_limit: 100
+  timeout_seconds: 35
+  retries: 3
+  wait_seconds: 1.1
+  backoff_seconds: 2
+thresholds:
+  fuzzy: 0.90
+  dynasty_min: 0
+  dynasty_max: 31
