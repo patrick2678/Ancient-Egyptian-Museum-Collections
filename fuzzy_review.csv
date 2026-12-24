@@ -1,0 +1,241 @@
+museum,id_1,id_2,title_1,title_2,similarity,decision,reason
+Chicago,134063,136335,Vessel,Vessel,1.0,retain both,different end years and object IDs
+Chicago,135173,141112,Ball Bead,Ball Bead,1.0,retain both,distinct catalogue IDs; shared title cannot establish identity
+Chicago,135173,141098,Ball Bead,Ball Bead,1.0,retain both,distinct catalogue IDs; shared title cannot establish identity
+Chicago,141112,141098,Ball Bead,Ball Bead,1.0,retain both,distinct catalogue IDs; shared title cannot establish identity
+Chicago,135999,135998,Eye of Horus (Wedjat) Amulet,Eye of Horus (Wedjat) Amulet,1.0,retain both,distinct catalogue IDs; shared title cannot establish identity
+Chicago,134449,134447,Scarab: Uninscribed,Scarab: Uninscribed,1.0,retain both,different medium descriptions and object IDs
+Chicago,94857,592,Bead with Name of King Amenemhat,Bead with Name of King Amenemhat,1.0,retain both,different medium descriptions and object IDs
+Chicago,134424,134422,Scarab: Cross Pattern,Scarab: Cross Pattern,1.0,retain both,distinct catalogue IDs; shared title cannot establish identity
+Chicago,141161,141159,Amulet of the Goddess Tawaret (Thoeris),Amulet of the Goddess Tawaret (Thoeris),1.0,retain both,different end years and object IDs
+Chicago,134309,134348,Scarab: Wish Formula (?),Scarab: Wish Formula (?),1.0,retain both,distinct catalogue IDs; shared title cannot establish identity
+Chicago,134309,134284,Scarab: Wish Formula (?),Scarab: Wish Formula,0.9091,retain both,distinct catalogue IDs; shared title cannot establish identity
+Chicago,136649,132507,Vessel,Vessel,1.0,retain both,different end years and object IDs
+Chicago,134348,134284,Scarab: Wish Formula (?),Scarab: Wish Formula,0.9091,retain both,distinct catalogue IDs; shared title cannot establish identity
+Chicago,141216,141213,"Ring: Horemheb, Beloved of Amon","Ring: Horemheb, Beloved of Amon",1.0,retain both,distinct catalogue IDs; shared title cannot establish identity
+Chicago,134043,134042,Rosette from the Temple of Ramesses III,Rosette from the Temple of Ramesses III,1.0,retain both,distinct catalogue IDs; shared title cannot establish identity
+Chicago,136076,136078,Amulet of a Djed Pillar,Amulet of a Djed Pillar,1.0,retain both,distinct catalogue IDs; shared title cannot establish identity
+Chicago,136076,136075,Amulet of a Djed Pillar,Amulet of a Djed Pillar,1.0,retain both,distinct catalogue IDs; shared title cannot establish identity
+Chicago,136017,136083,Amulet of the God Bes,Amulet of the God Bes,1.0,retain both,distinct catalogue IDs; shared title cannot establish identity
+Chicago,136002,135861,Amulet of the Goddess Bastet,Amulet of the Goddess Bastet,1.0,retain both,distinct catalogue IDs; shared title cannot establish identity
+Chicago,135870,136000,Amulet of a Heart,Amulet of a Headrest,0.9189,retain both,different medium descriptions and object IDs
+Chicago,135870,135842,Amulet of a Heart,Amulet of a Heart,1.0,retain both,different medium descriptions and object IDs
+Chicago,136078,136075,Amulet of a Djed Pillar,Amulet of a Djed Pillar,1.0,retain both,distinct catalogue IDs; shared title cannot establish identity
+Chicago,136000,135842,Amulet of a Headrest,Amulet of a Heart,0.9189,retain both,different medium descriptions and object IDs
+Chicago,140894,140976,Amulet of the God Bes,Amulet of the God Bes,1.0,retain both,different end years and object IDs
+Chicago,140894,140928,Amulet of the God Bes,Amulet of the God Bes,1.0,retain both,different end years and object IDs
+Chicago,140413,140410,Amulet of the Goddess Taweret (Thoeris),Amulet of the Goddess Taweret (Thoeris),1.0,retain both,distinct catalogue IDs; shared title cannot establish identity
+Chicago,133913,134283,Scarab with Hieroglyphs,Scarab with Hieroglyphs,1.0,retain both,different medium descriptions and object IDs
+Chicago,140976,140928,Amulet of the God Bes,Amulet of the God Bes,1.0,retain both,distinct catalogue IDs; shared title cannot establish identity
+Chicago,140960,140358,Amulet of the God Thoth as a Seated Baboon,Amulet of the God Thoth as a Seated Baboon,1.0,retain both,different medium descriptions and object IDs
+Chicago,140951,140922,Amulet of the God Thoth,Amulet of the God Thoth,1.0,retain both,distinct catalogue IDs; shared title cannot establish identity
+Chicago,140951,140921,Amulet of the God Thoth,Amulet of the God Thoth,1.0,retain both,distinct catalogue IDs; shared title cannot establish identity
+Chicago,140922,140921,Amulet of the God Thoth,Amulet of the God Thoth,1.0,retain both,distinct catalogue IDs; shared title cannot establish identity
+Chicago,140918,140917,Amulet of a Plummet,Amulet of a Plummet,1.0,retain both,distinct catalogue IDs; shared title cannot establish identity
+Chicago,140897,140899,Amulet of the God Shu,Amulet of the God Shu,1.0,retain both,distinct catalogue IDs; shared title cannot establish identity
+Chicago,136400,136349,Alabastron (Container for Scented Oil),Alabastron (Container for Scented Oil),1.0,retain both,different medium descriptions and object IDs
+Chicago,134575,134574,Amulet of the God Thoth Holding an Offering Table (?),Amulet of the God Thoth Holding an Offering Table (?),1.0,retain both,distinct catalogue IDs; shared title cannot establish identity
+Met,555966,566492,"Pot, Senetmenet","Pot, Senetmenet",1.0,retain both,"separate accessions 12.182.43a.1, .2 and 12.182.43d.1, .2"
+Met,556260,544423,Scarab,Scarab,1.0,retain both,separate accessions 05.3.302 and 26.7.713
+Met,560057,558618,Scarab,Scarab,1.0,retain both,separate accessions 30.8.674 and 10.130.273
+Met,560057,544671,Scarab,Scarab,1.0,retain both,separate accessions 30.8.674 and 26.7.622
+Met,558618,544671,Scarab,Scarab,1.0,retain both,separate accessions 10.130.273 and 26.7.622
+Met,558657,560086,Scarab,Scarab,1.0,retain both,separate accessions 10.130.409 and 30.8.729
+Met,558657,556445,Scarab,Scarab,1.0,retain both,separate accessions 10.130.409 and 26.7.576
+Met,560086,556445,Scarab,Scarab,1.0,retain both,separate accessions 30.8.729 and 26.7.576
+Met,560878,554864,Funerary Cones,Funerary Cone,0.963,retain both,separate accessions 15.2.59 and 30.6.72
+Met,560878,555042,Funerary Cones,Funerary Cones,1.0,retain both,separate accessions 15.2.59 and 15.2.55
+Met,560878,554868,Funerary Cones,Funerary Cone,0.963,retain both,separate accessions 15.2.59 and 30.6.83
+Met,554864,555042,Funerary Cone,Funerary Cones,0.963,retain both,separate accessions 30.6.72 and 15.2.55
+Met,554864,554868,Funerary Cone,Funerary Cone,1.0,retain both,separate accessions 30.6.72 and 30.6.83
+Met,555042,554868,Funerary Cones,Funerary Cone,0.963,retain both,separate accessions 15.2.55 and 30.6.83
+Met,554115,554009,"Scarab, private","Scarab, private",1.0,retain both,separate accessions 26.7.512 and 10.130.469
+Met,554237,554042,Scarab,Scarab,1.0,retain both,separate accessions 1975.408.2 and 04.2.335
+Met,554237,554201,Scarab,Scarab,1.0,retain both,separate accessions 1975.408.2 and 26.7.396
+Met,554042,554201,Scarab,Scarab,1.0,retain both,separate accessions 04.2.335 and 26.7.396
+Met,564020,564114,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1026 and 17.10.1120
+Met,564020,563501,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1026 and 17.10.507
+Met,564020,563959,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1026 and 17.10.965
+Met,564020,563427,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1026 and 17.10.433
+Met,564020,563785,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1026 and 17.10.791
+Met,564020,563845,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1026 and 17.10.851
+Met,564020,563765,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1026 and 17.10.771
+Met,564020,563876,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1026 and 17.10.882
+Met,564020,563933,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1026 and 17.10.939
+Met,564020,564101,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1026 and 17.10.1107
+Met,564020,563743,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1026 and 17.10.749
+Met,564020,564009,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1026 and 17.10.1015
+Met,564020,563647,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1026 and 17.10.653
+Met,564020,563430,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1026 and 17.10.436
+Met,564020,563712,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1026 and 17.10.718
+Met,564114,563501,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1120 and 17.10.507
+Met,564114,563959,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1120 and 17.10.965
+Met,564114,563427,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1120 and 17.10.433
+Met,564114,563785,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1120 and 17.10.791
+Met,564114,563845,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1120 and 17.10.851
+Met,564114,563765,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1120 and 17.10.771
+Met,564114,563876,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1120 and 17.10.882
+Met,564114,563933,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1120 and 17.10.939
+Met,564114,564101,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1120 and 17.10.1107
+Met,564114,563743,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1120 and 17.10.749
+Met,564114,564009,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1120 and 17.10.1015
+Met,564114,563647,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1120 and 17.10.653
+Met,564114,563430,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1120 and 17.10.436
+Met,564114,563712,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1120 and 17.10.718
+Met,563501,563959,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.507 and 17.10.965
+Met,563501,563427,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.507 and 17.10.433
+Met,563501,563785,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.507 and 17.10.791
+Met,563501,563845,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.507 and 17.10.851
+Met,563501,563765,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.507 and 17.10.771
+Met,563501,563876,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.507 and 17.10.882
+Met,563501,563933,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.507 and 17.10.939
+Met,563501,564101,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.507 and 17.10.1107
+Met,563501,563743,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.507 and 17.10.749
+Met,563501,564009,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.507 and 17.10.1015
+Met,563501,563647,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.507 and 17.10.653
+Met,563501,563430,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.507 and 17.10.436
+Met,563501,563712,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.507 and 17.10.718
+Met,563959,563427,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.965 and 17.10.433
+Met,563959,563785,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.965 and 17.10.791
+Met,563959,563845,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.965 and 17.10.851
+Met,563959,563765,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.965 and 17.10.771
+Met,563959,563876,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.965 and 17.10.882
+Met,563959,563933,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.965 and 17.10.939
+Met,563959,564101,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.965 and 17.10.1107
+Met,563959,563743,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.965 and 17.10.749
+Met,563959,564009,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.965 and 17.10.1015
+Met,563959,563647,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.965 and 17.10.653
+Met,563959,563430,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.965 and 17.10.436
+Met,563959,563712,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.965 and 17.10.718
+Met,563363,563264,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.369 and 17.10.270
+Met,563363,563043,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.369 and 17.10.49
+Met,563363,563338,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.369 and 17.10.344
+Met,563363,563182,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.369 and 17.10.188
+Met,563363,563254,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.369 and 17.10.260
+Met,563363,563237,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.369 and 17.10.243
+Met,563363,563368,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.369 and 17.10.374
+Met,563363,563209,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.369 and 17.10.215
+Met,563363,563272,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.369 and 17.10.278
+Met,563427,563785,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.433 and 17.10.791
+Met,563427,563845,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.433 and 17.10.851
+Met,563427,563765,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.433 and 17.10.771
+Met,563427,563876,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.433 and 17.10.882
+Met,563427,563933,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.433 and 17.10.939
+Met,563427,564101,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.433 and 17.10.1107
+Met,563427,563743,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.433 and 17.10.749
+Met,563427,564009,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.433 and 17.10.1015
+Met,563427,563647,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.433 and 17.10.653
+Met,563427,563430,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.433 and 17.10.436
+Met,563427,563712,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.433 and 17.10.718
+Met,563785,563845,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.791 and 17.10.851
+Met,563785,563765,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.791 and 17.10.771
+Met,563785,563876,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.791 and 17.10.882
+Met,563785,563933,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.791 and 17.10.939
+Met,563785,564101,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.791 and 17.10.1107
+Met,563785,563743,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.791 and 17.10.749
+Met,563785,564009,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.791 and 17.10.1015
+Met,563785,563647,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.791 and 17.10.653
+Met,563785,563430,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.791 and 17.10.436
+Met,563785,563712,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.791 and 17.10.718
+Met,563264,563043,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.270 and 17.10.49
+Met,563264,563338,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.270 and 17.10.344
+Met,563264,563182,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.270 and 17.10.188
+Met,563264,563254,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.270 and 17.10.260
+Met,563264,563237,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.270 and 17.10.243
+Met,563264,563368,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.270 and 17.10.374
+Met,563264,563209,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.270 and 17.10.215
+Met,563264,563272,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.270 and 17.10.278
+Met,563845,563765,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.851 and 17.10.771
+Met,563845,563876,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.851 and 17.10.882
+Met,563845,563933,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.851 and 17.10.939
+Met,563845,564101,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.851 and 17.10.1107
+Met,563845,563743,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.851 and 17.10.749
+Met,563845,564009,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.851 and 17.10.1015
+Met,563845,563647,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.851 and 17.10.653
+Met,563845,563430,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.851 and 17.10.436
+Met,563845,563712,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.851 and 17.10.718
+Met,563765,563876,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.771 and 17.10.882
+Met,563765,563933,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.771 and 17.10.939
+Met,563765,564101,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.771 and 17.10.1107
+Met,563765,563743,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.771 and 17.10.749
+Met,563765,564009,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.771 and 17.10.1015
+Met,563765,563647,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.771 and 17.10.653
+Met,563765,563430,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.771 and 17.10.436
+Met,563765,563712,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.771 and 17.10.718
+Met,563043,563338,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.49 and 17.10.344
+Met,563043,563182,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.49 and 17.10.188
+Met,563043,563254,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.49 and 17.10.260
+Met,563043,563237,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.49 and 17.10.243
+Met,563043,563368,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.49 and 17.10.374
+Met,563043,563209,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.49 and 17.10.215
+Met,563043,563272,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.49 and 17.10.278
+Met,563876,563933,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.882 and 17.10.939
+Met,563876,564101,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.882 and 17.10.1107
+Met,563876,563743,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.882 and 17.10.749
+Met,563876,564009,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.882 and 17.10.1015
+Met,563876,563647,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.882 and 17.10.653
+Met,563876,563430,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.882 and 17.10.436
+Met,563876,563712,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.882 and 17.10.718
+Met,563338,563182,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.344 and 17.10.188
+Met,563338,563254,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.344 and 17.10.260
+Met,563338,563237,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.344 and 17.10.243
+Met,563338,563368,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.344 and 17.10.374
+Met,563338,563209,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.344 and 17.10.215
+Met,563338,563272,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.344 and 17.10.278
+Met,563182,563254,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.188 and 17.10.260
+Met,563182,563237,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.188 and 17.10.243
+Met,563182,563368,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.188 and 17.10.374
+Met,563182,563209,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.188 and 17.10.215
+Met,563182,563272,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.188 and 17.10.278
+Met,563933,564101,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.939 and 17.10.1107
+Met,563933,563743,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.939 and 17.10.749
+Met,563933,564009,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.939 and 17.10.1015
+Met,563933,563647,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.939 and 17.10.653
+Met,563933,563430,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.939 and 17.10.436
+Met,563933,563712,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.939 and 17.10.718
+Met,564101,563743,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1107 and 17.10.749
+Met,564101,564009,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1107 and 17.10.1015
+Met,564101,563647,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1107 and 17.10.653
+Met,564101,563430,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1107 and 17.10.436
+Met,564101,563712,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1107 and 17.10.718
+Met,563743,564009,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.749 and 17.10.1015
+Met,563743,563647,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.749 and 17.10.653
+Met,563743,563430,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.749 and 17.10.436
+Met,563743,563712,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.749 and 17.10.718
+Met,564009,563647,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1015 and 17.10.653
+Met,564009,563430,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1015 and 17.10.436
+Met,564009,563712,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.1015 and 17.10.718
+Met,563647,563430,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.653 and 17.10.436
+Met,563647,563712,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.653 and 17.10.718
+Met,563430,563712,Jar Label,Jar Label,1.0,retain both,separate accessions 17.10.436 and 17.10.718
+Met,563254,563237,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.260 and 17.10.243
+Met,563254,563368,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.260 and 17.10.374
+Met,563254,563209,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.260 and 17.10.215
+Met,563254,563272,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.260 and 17.10.278
+Met,563237,563368,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.243 and 17.10.374
+Met,563237,563209,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.243 and 17.10.215
+Met,563237,563272,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.243 and 17.10.278
+Met,553886,553963,Scarab,Scarab,1.0,retain both,separate accessions 26.7.197 and 10.130.97
+Met,563368,563209,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.374 and 17.10.215
+Met,563368,563272,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.374 and 17.10.278
+Met,563209,563272,Jar label fragments,Jar label fragments,1.0,retain both,separate accessions 17.10.215 and 17.10.278
+Met,569437,569517,Scarab,Scarab,1.0,retain both,separate accessions 10.130.523 and 26.7.370
+Met,569437,569403,Scarab,Scarab,1.0,retain both,separate accessions 10.130.523 and 04.2.308
+Met,569437,569545,Scarab,Scarab,1.0,retain both,separate accessions 10.130.523 and 26.7.455
+Met,569437,569562,Scarab,Scarab,1.0,retain both,separate accessions 10.130.523 and 26.7.514
+Met,569437,569537,Scarab,Scarab,1.0,retain both,separate accessions 10.130.523 and 26.7.444
+Met,569517,569403,Scarab,Scarab,1.0,retain both,separate accessions 26.7.370 and 04.2.308
+Met,569517,569545,Scarab,Scarab,1.0,retain both,separate accessions 26.7.370 and 26.7.455
+Met,569517,569562,Scarab,Scarab,1.0,retain both,separate accessions 26.7.370 and 26.7.514
+Met,569517,569537,Scarab,Scarab,1.0,retain both,separate accessions 26.7.370 and 26.7.444
+Met,569403,569545,Scarab,Scarab,1.0,retain both,separate accessions 04.2.308 and 26.7.455
+Met,569403,569562,Scarab,Scarab,1.0,retain both,separate accessions 04.2.308 and 26.7.514
+Met,569403,569537,Scarab,Scarab,1.0,retain both,separate accessions 04.2.308 and 26.7.444
+Met,569545,569562,Scarab,Scarab,1.0,retain both,separate accessions 26.7.455 and 26.7.514
+Met,569545,569537,Scarab,Scarab,1.0,retain both,separate accessions 26.7.455 and 26.7.444
+Met,545193,569133,Hieratic ostracon,Hieratic ostracon,1.0,retain both,separate accessions 09.184.699 and 21.2.23
+Met,569562,569537,Scarab,Scarab,1.0,retain both,separate accessions 26.7.514 and 26.7.444
+Met,568146,568113,Foundation Deposit Plaque,Foundation Deposit Plaque,1.0,retain both,separate accessions 35.3.197 and 35.3.162
+Met,558897,560798,String of beads,String of beads,1.0,retain both,separate accessions 10.130.3146 and 10.130.3151
+Met,555373,553345,Shu amulet,Shu amulet,1.0,retain both,separate accessions 89.2.289 and 89.2.286
+Met,555184,550949,Scarab,Scarab,1.0,retain both,separate accessions 26.7.382 and 26.7.330
